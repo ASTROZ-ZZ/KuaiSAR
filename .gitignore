@@ -1,0 +1,7 @@
+# KuaiSAR dataset files are several gigabytes and stay outside this repository.
+data/*.csv
+data/*.csv.gz
+data/*.parquet
+.DS_Store
+__pycache__/
+*.py[cod]

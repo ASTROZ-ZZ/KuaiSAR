@@ -1,0 +1,55 @@
+{
+  "downloaded_at": "2026-11-12T11:31:03.366Z",
+  "files": [
+    {
+      "path": "full/item_features.parquet",
+      "source_url": "https://huggingface.co/datasets/valeriol29/KuaiSAR/resolve/203632263875316008858161abb322da816a7acc/full_item_features/train/0000.parquet",
+      "repository": "valeriol29/KuaiSAR",
+      "revision": "203632263875316008858161abb322da816a7acc",
+      "source_path": "full_item_features/train/0000.parquet",
+      "size_bytes": 456854870,
+      "sha256": "08bc8783f5345bbcff37529f3a0a43d7daddf53a4b750b2173d6bc2d6021da14",
+      "status": "complete"
+    },
+    {
+      "path": "full/rec_inter.parquet",
+      "source_url": "https://huggingface.co/datasets/valeriol29/KuaiSAR/resolve/203632263875316008858161abb322da816a7acc/full_rec_inter/train/0000.parquet",
+      "repository": "valeriol29/KuaiSAR",
+      "revision": "203632263875316008858161abb322da816a7acc",
+      "source_path": "full_rec_inter/train/0000.parquet",
+      "size_bytes": 282463265,
+      "sha256": "94c706fd1ffe60ac8d9f300ede38027bef4730827aea7d9cfb2bb2872987d82e",
+      "status": "complete"
+    },
+    {
+      "path": "full/social_network.parquet",
+      "source_url": "https://huggingface.co/datasets/valeriol29/KuaiSAR/resolve/203632263875316008858161abb322da816a7acc/full_social_network/train/0000.parquet",
+      "repository": "valeriol29/KuaiSAR",
+      "revision": "203632263875316008858161abb322da816a7acc",
+      "source_path": "full_social_network/train/0000.parquet",
+      "size_bytes": 7946,
+      "sha256": "199bcbdeacc9f2cee43d061c9523f18335067b38282a65d6ca994b8dfee917dd",
+      "status": "complete"
+    },
+    {
+      "path": "full/src_inter.parquet",
+      "source_url": "https://huggingface.co/datasets/valeriol29/KuaiSAR/resolve/203632263875316008858161abb322da816a7acc/full_src_inter/train/0000.parquet",
+      "repository": "valeriol29/KuaiSAR",
+      "revision": "203632263875316008858161abb322da816a7acc",
+      "source_path": "full_src_inter/train/0000.parquet",
+      "size_bytes": 72982722,
+      "sha256": "bf4d21661b85558552d71dd3f7988302a786122bfc5a5ae1172d533baca1127b",
+      "status": "complete"
+    },
+    {
+      "path": "full/user_features.parquet",
+      "source_url": "https://huggingface.co/datasets/valeriol29/KuaiSAR/resolve/203632263875316008858161abb322da816a7acc/full_user_features/train/0000.parquet",
+      "repository": "valeriol29/KuaiSAR",
+      "revision": "203632263875316008858161abb322da816a7acc",
+      "source_path": "full_user_features/train/0000.parquet",
+      "size_bytes": 129154,
+      "sha256": "7fb6ac076fb4abbaf5c99f5511f180dec48aa9f4bba722f2b21fcd34828d348c",
+      "status": "complete"
+    }
+  ]
+}
